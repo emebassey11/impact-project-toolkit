@@ -66,6 +66,23 @@ The project brought together volunteers, sponsors, healthcare partners and servi
 [Read the full case study](UNIUYO-HEALTH-WEEK-2026.md)
 
 
+## About the Project Manager
+
+Impact Project Toolkit is developed by Eme Asuquo Bassey, a project manager with experience in planning, coordinating and delivering community-focused and social impact initiatives.
+
+My experience includes:
+
+- Project planning and implementation.
+- Team and volunteer coordination.
+- Stakeholder engagement and partnership development.
+- Resource mobilisation.
+- Event and campaign management.
+- Monitoring, evaluation and impact reporting.
+
+I am particularly interested in building practical systems that help individuals and organisations turn ideas into well-structured, achievable projects.
+
+**My approach:** Clear planning. Strong collaboration. Effective execution. Measurable impact.
+
 Get Involved
 
 We welcome contributions, feedback and collaboration from project managers, young changemakers, development practitioners and organisations.
