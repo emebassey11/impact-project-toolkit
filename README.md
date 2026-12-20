@@ -39,6 +39,9 @@ What We Offer
 - Monitoring and evaluation frameworks.
 - Impact reporting templates.
 - Project communication resources.
+- 
+Explore our [Project Management Templates](templates/README.md) for practical resources covering project planning, budgeting, implementation, stakeholder management, risk management, communication, and monitoring and evaluation.
+
 
 Our Approach
 
