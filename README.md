@@ -46,6 +46,26 @@ We believe meaningful impact requires more than good intentions. It requires pro
 
 Our resources are designed to help individuals and organisations move from identifying problems to developing solutions and measuring results.
 
+## Project Case Studies
+
+This section highlights practical applications of project management principles through real projects, documenting the planning process, implementation strategies, challenges, results and lessons learned.
+
+### UniUyo Health Week 2026
+
+A public health project independently conceived, planned and managed at the University of Uyo, Nigeria.
+
+The project brought together volunteers, sponsors, healthcare partners and service providers to deliver health screenings, medical consultations, first-aid training and eye checks.
+
+**Key Results**
+- Approximately 500 students screened and consulted.
+- 150 people trained in first aid.
+- 50 people received eye checks.
+- 4 headline sponsors and over 30 additional partners.
+- 20 volunteers coordinated across different workstreams.
+
+[Read the full case study](UNIUYO-HEALTH-WEEK-2026.md)
+
+
 Get Involved
 
 We welcome contributions, feedback and collaboration from project managers, young changemakers, development practitioners and organisations.
