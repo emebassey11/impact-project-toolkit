@@ -1,32 +1,61 @@
-# impact-project-toolkit
-An open-source project management toolkit designed to help young changemakers and organisations plan, implement and evaluate impactful projects.
-# Impact Project Toolkit
+Impact Project Toolkit
 
-## About the Project
-Impact Project Toolkit is an open-source resource designed to help young changemakers, nonprofits and organisations plan, manage and execute impactful projects.
+Turning Ideas into Impact
 
-## Our Mission
-To bridge the gap between ideas and execution by providing accessible project management tools.
+About the Project
 
-## Project Objectives
-- Improve project planning and execution.
-- Provide practical project management templates.
-- Support community-driven initiatives.
-- Strengthen monitoring and evaluation.
-- Encourage youth-led innovation.
+Impact Project Toolkit is an open-source initiative designed to equip young changemakers, nonprofit organisations and community-based organisations with practical tools and resources for planning, managing, implementing and evaluating social impact projects.
 
-## Resources
-- Project Proposal Templates
-- Budget Planning Tools
-- Risk Management Templates
-- Monitoring and Evaluation Guides
-- Impact Reporting Templates
+The toolkit focuses on simplifying project management processes and making structured project development more accessible to individuals and organisations working to create positive change.
 
-## Project Lead
-Eme Bassey
+Our Mission
 
-## Project Status
-Currently in development.
+To bridge the gap between ideas and execution by providing accessible, practical and adaptable project management resources.
 
-## License
-MIT License
+Who We Serve
+
+- Young changemakers and emerging leaders.
+- Nonprofit organisations.
+- Community-based organisations.
+- Public health advocates.
+- Social impact practitioners.
+- Youth-led initiatives.
+
+Our Focus Areas
+
+- Public Health
+- Community Development
+- Youth Development
+- Social Impact
+- Education and Community Engagement
+
+What We Offer
+
+- Project proposal templates.
+- Project budgeting tools.
+- Implementation plans.
+- Risk management resources.
+- Stakeholder management tools.
+- Monitoring and evaluation frameworks.
+- Impact reporting templates.
+- Project communication resources.
+
+Our Approach
+
+We believe meaningful impact requires more than good intentions. It requires proper planning, collaboration, accountability, effective implementation and continuous learning.
+
+Our resources are designed to help individuals and organisations move from identifying problems to developing solutions and measuring results.
+
+Get Involved
+
+We welcome contributions, feedback and collaboration from project managers, young changemakers, development practitioners and organisations.
+
+Together, we can make effective project management more accessible.
+
+Project Status
+
+Currently under development.
+
+License
+
+MIT License.
